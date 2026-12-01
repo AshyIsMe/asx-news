@@ -1,4 +1,38 @@
 ASX Code,Date,Price sens.,Headline
+SVN,01/12/2026  6:01 pm,Â,Monthly Units on Issue - November 2026  1  page  262.7KB
+KAM,01/12/2026  5:59 pm,Â,Monthly AUM Update  1  page  353.0KB
+BGT,01/12/2026  5:56 pm,Â,Change of Director's Interest Notice x 5  10  pages  398.0KB
+ROA,01/12/2026  5:55 pm,Â,Monthly Units on Issue - November 2026  1  page  240.4KB
+AGY,01/12/2026  5:54 pm,Â,Notification of cessation of securities - AGY  4  pages  10.8KB
+CUF,01/12/2026  5:54 pm,Â,Application for quotation of securities - CUF  6  pages  14.2KB
+BTX,01/12/2026  5:54 pm,Â,Monthly Units on Issue - November 2026  1  page  227.9KB
+GMD,01/12/2026  5:53 pm,Â,Change in substantial holding from MS  153  pages  13.4MB
+SKM,01/12/2026  5:52 pm,Â,Change of Director's Interest Notice - D Segman  4  pages  293.4KB
+ADE,01/12/2026  5:51 pm,Â,Monthly Units on Issue - November 2026  1  page  369.8KB
+SKM,01/12/2026  5:51 pm,Â,Change of Director's Interest Notice - M Jardine  3  pages  300.1KB
+XAS,01/12/2026  5:50 pm,Â,XASG - updated PDS  50  pages  767.3KB
+SKM,01/12/2026  5:49 pm,Â,Notice under Section 708A  1  page  113.5KB
+SHO,01/12/2026  5:48 pm,Â,Constitution  72  pages  983.0KB
+SKM,01/12/2026  5:48 pm,Â,Notification regarding unquoted securities - SKM  6  pages  16.0KB
+SKM,01/12/2026  5:47 pm,Â,Notification regarding unquoted securities - SKM  6  pages  15.9KB
+SKM,01/12/2026  5:47 pm,Â,Notification regarding unquoted securities - SKM  6  pages  16.5KB
+BGT,01/12/2026  5:47 pm,Â,Notification regarding unquoted securities - BGT  6  pages  15.7KB
+SKM,01/12/2026  5:47 pm,Â,Application for quotation of securities - SKM  7  pages  17.7KB
+KKC,01/12/2026  5:46 pm,Â,Ceasing to be a substantial holder from HUB  7  pages  532.1KB
+HUB,01/12/2026  5:46 pm,Â,Ceasing to be a substantial holder for KKC  7  pages  532.1KB
+CAY,01/12/2026  5:44 pm,Â,Final Director's Interest Notice  2  pages  236.9KB
+CAY,01/12/2026  5:43 pm,Â,Initial Director's Interest Notice  2  pages  237.6KB
+XYZ,01/12/2026  5:43 pm,Â,"Disclosure Document - Block, Inc. - Options Prospectus  78  pages  946.5KB"
+XYZ,01/12/2026  5:42 pm,Â,"Block, Inc. - Cleansing Notice (Including OM)  132  pages  1.4MB"
+HUM,01/12/2026  5:38 pm,Â,Appointment of Chair & other corporate changes  1  page  156.9KB
+ARC,01/12/2026  5:37 pm,Â,Final Director's Interest Notice - Michael Walker  3  pages  280.1KB
+VIT,01/12/2026  5:37 pm,Â,Notification regarding unquoted securities - VIT  7  pages  17.0KB
+AM5,01/12/2026  5:36 pm,Â,Application for quotation of securities - AM5  6  pages  14.5KB
+XAL,01/12/2026  5:36 pm,Â,XALG - updated PDS  46  pages  732.7KB
+AUZ,01/12/2026  5:35 pm,Â,Final Director's Interest Notice x 2  4  pages  210.2KB
+AUZ,01/12/2026  5:35 pm,Â,Change of Director's Interest Notice  3  pages  263.9KB
+VIT,01/12/2026  5:34 pm,Â,Notification regarding unquoted securities - VIT  6  pages  14.8KB
+VIT,01/12/2026  5:34 pm,Â,Vitura CEO and Board Renewal Update  3  pages  294.2KB
 AUZ,01/12/2026  5:31 pm,Â,Director Appointment/Resignation  1  page  270.0KB
 VHM,01/12/2026  5:29 pm,Â,Change of Director's Interest Notice x 5  10  pages  1.6MB
 TTT,01/12/2026  5:29 pm,Â,Ceasing to be a substantial holder  3  pages  163.4KB
@@ -29,13 +63,7 @@ ATH,01/12/2026  5:05 pm,Â,Notification of cessation of securities - ATH  5  pag
 LFT,01/12/2026  5:05 pm,Â,Change of Director's Interest Notice  2  pages  301.5KB
 FRS,01/12/2026  5:04 pm,Â,Notification regarding unquoted securities - FRS  6  pages  15.1KB
 ANG,01/12/2026  5:04 pm,Â,Notification regarding unquoted securities - ANG  6  pages  15.0KB
-31B,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
-30B,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
-29B,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
-28B,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
-HYL,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
-AEB,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
-BSU,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
+HCR,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
 ROY,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
 QMA,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
 OZB,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
@@ -47,10 +75,16 @@ HBR,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
 UMA,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
 HVS,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
 YMA,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
+BSU,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
+AEB,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
+28B,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
+29B,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
+30B,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
+31B,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
 ECR,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
 COM,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
 DCR,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
-HCR,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
+HYL,01/12/2026  5:04 pm,Â,DRP Issue Price  1  page  65.9KB
 VTX,01/12/2026  4:59 pm,Â,Application for quotation of securities - VTX  6  pages  14.8KB
 VTX,01/12/2026  4:56 pm,Â,Application for quotation of securities - VTX  6  pages  14.8KB
 VBX,01/12/2026  4:53 pm,Â,Change in substantial holding  3  pages  194.5KB
@@ -286,20 +320,12 @@ QGF,01/12/2026  10:11 am,Â,Change of Name of Responsible Entity & Issuer  1  pa
 GDF,01/12/2026  10:09 am,Â,Change of Company Secretary  1  page  75.3KB
 MEK,01/12/2026  10:07 am,Â,Application for quotation of securities - MEK  6  pages  14.2KB
 NVA,01/12/2026  10:05 am,Â,Statement of CDIs on issue - NVA  4  pages  11.6KB
-GDX,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
-MOA,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
-QUA,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
-CET,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
-IFR,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
-ESG,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
-EMK,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 CNE,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 REI,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 QHA,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 GOA,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 HLT,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 ESP,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
-VLU,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 CLN,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 QSM,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 GPE,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
@@ -310,6 +336,14 @@ DFN,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages 
 GRI,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 GWT,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 URA,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
+EMK,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
+ESG,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
+IFR,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
+CET,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
+QUA,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
+MOA,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
+GDX,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
+VLU,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 WMA,01/12/2026  10:03 am,Â,Michael Cottier Appendix 3Y  2  pages  230.0KB
 RFF,01/12/2026  10:01 am,,Dividend/Distribution - RFF  4  pages  12.1KB
 WMA,01/12/2026  10:00 am,Â,Bruce Tomlinson Appendix 3Y  2  pages  230.4KB
