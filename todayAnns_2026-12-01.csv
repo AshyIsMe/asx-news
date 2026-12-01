@@ -1,4 +1,15 @@
 ASX Code,Date,Price sens.,Headline
+MNO,01/12/2026  6:21 pm,Â,Notification regarding unquoted securities - MNO  5  pages  12.8KB
+CNJ,01/12/2026  6:21 pm,Â,Change of Director's Interest Notice  2  pages  178.8KB
+XEN,01/12/2026  6:21 pm,Â,Notification of cessation of securities - XEN  4  pages  10.8KB
+QXR,01/12/2026  6:19 pm,Â,Change of Director's Interest Notice x3  8  pages  524.2KB
+QXR,01/12/2026  6:18 pm,Â,Cleansing Notice  1  page  121.7KB
+QXR,01/12/2026  6:17 pm,Â,Application for quotation of securities - QXR  6  pages  16.6KB
+QXR,01/12/2026  6:17 pm,Â,Notification regarding unquoted securities - QXR  8  pages  23.8KB
+TTM,01/12/2026  6:17 pm,Â,Change of Company Secretary  1  page  235.3KB
+FRS,01/12/2026  6:09 pm,Â,Change of Director's Interest Notice - DG  2  pages  306.3KB
+FRS,01/12/2026  6:07 pm,Â,Change of Director's Interest Notice - BH  2  pages  319.3KB
+MP1,01/12/2026  6:07 pm,Â,Change of Director's Interest Notice X 3  7  pages  367.0KB
 SVN,01/12/2026  6:01 pm,Â,Monthly Units on Issue - November 2026  1  page  262.7KB
 KAM,01/12/2026  5:59 pm,Â,Monthly AUM Update  1  page  353.0KB
 BGT,01/12/2026  5:56 pm,Â,Change of Director's Interest Notice x 5  10  pages  398.0KB
@@ -320,22 +331,22 @@ QGF,01/12/2026  10:11 am,Â,Change of Name of Responsible Entity & Issuer  1  pa
 GDF,01/12/2026  10:09 am,Â,Change of Company Secretary  1  page  75.3KB
 MEK,01/12/2026  10:07 am,Â,Application for quotation of securities - MEK  6  pages  14.2KB
 NVA,01/12/2026  10:05 am,Â,Statement of CDIs on issue - NVA  4  pages  11.6KB
-CNE,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
-REI,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
-QHA,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
-GOA,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
-HLT,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
-ESP,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
-CLN,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
-QSM,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
-GPE,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 HVL,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
-QHS,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 MHO,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 DFN,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 GRI,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 GWT,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 URA,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
+GPE,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
+QSM,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
+CLN,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
+VLU,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
+ESP,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
+HLT,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
+GOA,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
+QHA,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
+REI,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
+CNE,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 EMK,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 ESG,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 IFR,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
@@ -343,7 +354,7 @@ CET,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages 
 QUA,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 MOA,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 GDX,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
-VLU,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
+QHS,01/12/2026  10:04 am,Â,Replacement Product Disclosure Statement  84  pages  1.7MB
 WMA,01/12/2026  10:03 am,Â,Michael Cottier Appendix 3Y  2  pages  230.0KB
 RFF,01/12/2026  10:01 am,,Dividend/Distribution - RFF  4  pages  12.1KB
 WMA,01/12/2026  10:00 am,Â,Bruce Tomlinson Appendix 3Y  2  pages  230.4KB
