@@ -359,7 +359,7 @@
 "CAF","CENTREPOINT ALLIANCE LIMITED","Financial Services","25/06/2002",86351809
 "CAM","CLIME CAPITAL LIMITED","Not Applic","03/02/2004",89130993
 "CAN","CANN GROUP LIMITED","Pharmaceuticals, Biotechnology & Life Sciences","04/05/2017",6642374
-"CAQ","CAQ HOLDINGS LIMITED","Real Estate Management & Development","25/07/2005",6460077
+"CAQ","CAQ HOLDINGS LIMITED","Real Estate Management & Development","25/07/2005","--"
 "CAR","CAR GROUP LIMITED","Media & Entertainment","10/09/2009",10049844968
 "CAT","CATAPULT SPORTS LTD","Software & Services","19/12/2014",774140051
 "CAV","CARNAVALE RESOURCES LIMITED","Materials","15/03/2007",26567594
@@ -618,7 +618,7 @@
 "EPM","ECLIPSE METALS LIMITED.","Energy","17/02/2011",32918024
 "EPN","EPSILON HEALTHCARE LIMITED","Pharmaceuticals, Biotechnology & Life Sciences","04/05/2017",7782080
 "EPX","EPX LIMITED","Software & Services","12/05/2021",11926496
-"EPXN","EPX LIMITED","Software & Services","12/05/2021","--"
+"EPXN","EPX LIMITED","Software & Services","12/05/2021",
 "EPY","EARLYPAY LTD","Financial Services","23/02/2010",27906668
 "EQR","EQ RESOURCES LIMITED","Materials","06/06/2006",1612815779
 "EQT","EQT HOLDINGS LIMITED","Financial Services","06/08/1985",582035880
@@ -1551,7 +1551,7 @@
 "SOM","SOMNOMED LIMITED","Health Care Equipment & Services","27/08/2004",79116571
 "SOP","SYNERTEC CORPORATION LIMITED","Commercial & Professional Services","28/05/2013",46731503
 "SOR","STRATEGIC ELEMENTS LIMITED","Financial Services","11/08/2011",19586082
-"SP2","STONEPEAK-PLUS INFRA2 TRUST","Not Applic","14/12/2026",0
+"SP2","STONEPEAK-PLUS INFRA2 TRUST","Not Applic","14/12/2026",
 "SP3","SPECTUR LIMITED","Technology Hardware & Equipment","01/08/2017",2495536
 "SP8","STREAMPLAY STUDIO LIMITED","Media & Entertainment","09/06/1971",7987526
 "SPA","SPACETALK LTD","Software & Services","17/07/2001",34673368
@@ -1801,7 +1801,7 @@
 "WYX","WESTERN YILGARN NL","Materials","25/05/2007",5160072
 "WZR","WISR LIMITED","Financial Services","16/03/1989",64352869
 "X2M","X2M CONNECT LIMITED","Technology Hardware & Equipment","22/09/2021",9138913
-"X2MNA","X2M CONNECT LIMITED","Technology Hardware & Equipment","22/09/2021","--"
+"X2MNA","X2M CONNECT LIMITED","Technology Hardware & Equipment","22/09/2021",
 "XEN","XENITRA LIMITED","Consumer Discretionary Distribution & Retail","07/12/2011",14474076
 "XF1","XREF LIMITED","Software & Services","18/04/2007",9243770
 "XGL","XAMBLE GROUP LIMITED","Media & Entertainment","06/07/2015",3588279
