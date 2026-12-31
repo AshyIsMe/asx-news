@@ -1,4 +1,22 @@
 ASX Code,Date,Price sens.,Headline
+CTW,31/12/2026  1:16 pm,Â,CitiFirst STW SFI Dividend Final Amount  1  page  24.8KB
+CTW,31/12/2026  1:15 pm,Â,CitiFirst STW SFI MINIs Dividend Final Amount  1  page  24.5KB
+CTW,31/12/2026  1:14 pm,Â,CitiFirst SFY SFI Dividend Final Amount  1  page  24.4KB
+CTW,31/12/2026  1:13 pm,Â,CitiFirst SFY SFI MINIs Dividend Final Amount  1  page  24.5KB
+CTW,31/12/2026  1:12 pm,Â,CitiFirst IVV SFI Dividend Final Amount  2  pages  30.7KB
+EXR,31/12/2026  1:12 pm,Â,Appendix 3Y - SN  2  pages  308.2KB
+CTW,31/12/2026  1:11 pm,Â,CitiFirst IVV SFI MINIs Dividend Final Amount  1  page  24.5KB
+CTW,31/12/2026  1:10 pm,Â,CitiFirst IOO SFI Dividend Final Amount  1  page  24.5KB
+CTW,31/12/2026  1:09 pm,Â,CitiFirst IOO SFI MINIs Dividend Final Amount  1  page  24.5KB
+CTW,31/12/2026  1:09 pm,Â,CitiFirst IJR SFI MINIs Dividend Final Amount  1  page  24.4KB
+CTW,31/12/2026  1:08 pm,Â,CitiFirst IEU SFI Dividend Final Amount  1  page  25.5KB
+CTW,31/12/2026  1:07 pm,Â,CitiFirst IAA SFI Dividend Final Amount  1  page  24.5KB
+SB2,31/12/2026  1:02 pm,Â,Notification of cessation of securities - SB2  4  pages  10.8KB
+EXR,31/12/2026  12:57 pm,Â,Notification of cessation of securities - EXR  4  pages  10.8KB
+L1M,31/12/2026  12:55 pm,Â,"Notice of General Meeting, Proxy Form & Access Letter  25  pages  512.7KB"
+URF,31/12/2026  12:53 pm,Â,Final Director's Interest Notice - Sean Banchik  2  pages  193.0KB
+PCI,31/12/2026  12:49 pm,Â,Daily Net Tangible Asset Statement  1  page  460.0KB
+URF,31/12/2026  12:48 pm,Â,Board Update  1  page  145.5KB
 EIG,31/12/2026  12:42 pm,Â,Monthly Portfolio Disclosure  2  pages  179.0KB
 MEG,31/12/2026  12:41 pm,Â,Director Resignations and Final Director's Interest Notices  5  pages  551.0KB
 MMS,31/12/2026  12:36 pm,Â,Completion of sale of PSS business  1  page  106.0KB
@@ -59,8 +77,9 @@ FSU,31/12/2026  10:01 am,Â,Dividend Reinvestment Plan Prices  2  pages  170.0KB
 MON,31/12/2026  10:01 am,Â,Dividend Reinvestment Plan Prices  2  pages  170.0KB
 SUB,31/12/2026  10:01 am,Â,Dividend Reinvestment Plan Prices  2  pages  170.0KB
 PLU,31/12/2026  10:01 am,Â,Dividend Reinvestment Plan Prices  2  pages  170.0KB
+MVR,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
 VHG,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
-AQT,31/12/2026  9:58 am,Â,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
+VGR,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
 VBA,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
 RMB,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
 XGO,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
@@ -74,13 +93,12 @@ GRN,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 20
 REI,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
 FLO,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
 IFR,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
-MVS,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
-MVW,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
-MVE,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
-MVR,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
-MVA,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
 MVB,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
-VGR,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
+MVA,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
+AQT,31/12/2026  9:58 am,Â,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
+MVE,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
+MVW,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
+MVS,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
 CBL,31/12/2026  9:55 am,Â,Completion of Marketable Parcel Sale Facility  2  pages  257.3KB
 NVX,31/12/2026  9:51 am,Â,Application for quotation of securities - NVX  6  pages  14.5KB
 LNW,31/12/2026  9:41 am,Â,Change of Director's Interest Notice (Jamie Odell)  3  pages  205.2KB
@@ -88,8 +106,8 @@ WOW,31/12/2026  9:40 am,,Update on Woolworths Group cyber incidents  2  pages  1
 LNW,31/12/2026  9:40 am,Â,Change of Director's Interest Notice (Antonia Korsanos)  3  pages  202.5KB
 NMG,31/12/2026  9:37 am,,NMG notes ODY announcement of competing proposal  1  page  489.1KB
 ODY,31/12/2026  9:37 am,,NMG: NMG notes ODY announcement of competing proposal  1  page  489.1KB
-GSC,31/12/2026  9:32 am,,Estimated distribution - December 2026  2  pages  175.1KB
 ASU,31/12/2026  9:32 am,,Estimated distribution - December 2026  2  pages  175.1KB
+GSC,31/12/2026  9:32 am,,Estimated distribution - December 2026  2  pages  175.1KB
 GHI,31/12/2026  9:32 am,,Estimated distribution - December 2026  2  pages  175.1KB
 PGL,31/12/2026  9:28 am,Â,Letter to Shareholders  1  page  111.8KB
 PGL,31/12/2026  9:27 am,Â,Notice of General Meeting/Proxy Form  21  pages  908.6KB
