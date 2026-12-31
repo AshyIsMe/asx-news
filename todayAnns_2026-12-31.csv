@@ -1,4 +1,12 @@
 ASX Code,Date,Price sens.,Headline
+NOR,31/12/2026  3:12 pm,Â,Application for quotation of securities - NOR  6  pages  15.2KB
+FPH,31/12/2026  3:11 pm,Â,Change in substantial holding  7  pages  614.0KB
+BMR,31/12/2026  3:07 pm,Â,Application for quotation of securities - BMR  6  pages  14.5KB
+SOM,31/12/2026  3:06 pm,Â,Application for quotation of securities - SOM  7  pages  15.7KB
+SOM,31/12/2026  3:04 pm,Â,Notification of cessation of securities - SOM  6  pages  15.3KB
+NOR,31/12/2026  3:03 pm,Â,Notification regarding unquoted securities - NOR  7  pages  16.2KB
+UWC,31/12/2026  2:57 pm,Â,Update - Notification of buy-back - UWC  6  pages  14.4KB
+BET,31/12/2026  2:55 pm,Â,Change in substantial holding  2  pages  115.6KB
 MEC,31/12/2026  2:42 pm,Â,NTA at 24.12.2026 Pre-tax 1.2417 Post-tax 1.2336  1  page  253.1KB
 TML,31/12/2026  2:38 pm,,Completion of Acquisition  1  page  459.1KB
 CTW,31/12/2026  2:34 pm,Â,CitiFirst Instalment MINIs Strike Changes Effective 4 Jan 27  9  pages  1.3MB
@@ -110,7 +118,6 @@ MON,31/12/2026  10:01 am,Â,Dividend Reinvestment Plan Prices  2  pages  170.0KB
 SUB,31/12/2026  10:01 am,Â,Dividend Reinvestment Plan Prices  2  pages  170.0KB
 PLU,31/12/2026  10:01 am,Â,Dividend Reinvestment Plan Prices  2  pages  170.0KB
 MVB,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
-AQT,31/12/2026  9:58 am,Â,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
 MVA,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
 MVR,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
 MVE,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
@@ -131,16 +138,17 @@ RMB,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 20
 VBA,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
 VGR,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
 VHG,31/12/2026  9:58 am,,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
+AQT,31/12/2026  9:58 am,Â,Final Dividend/Distribution for period ending 31 Dec 2026  2  pages  182.3KB
 CBL,31/12/2026  9:55 am,Â,Completion of Marketable Parcel Sale Facility  2  pages  257.3KB
 NVX,31/12/2026  9:51 am,Â,Application for quotation of securities - NVX  6  pages  14.5KB
 LNW,31/12/2026  9:41 am,Â,Change of Director's Interest Notice (Jamie Odell)  3  pages  205.2KB
 WOW,31/12/2026  9:40 am,,Update on Woolworths Group cyber incidents  2  pages  180.0KB
 LNW,31/12/2026  9:40 am,Â,Change of Director's Interest Notice (Antonia Korsanos)  3  pages  202.5KB
-ODY,31/12/2026  9:37 am,,NMG: NMG notes ODY announcement of competing proposal  1  page  489.1KB
 NMG,31/12/2026  9:37 am,,NMG notes ODY announcement of competing proposal  1  page  489.1KB
-ASU,31/12/2026  9:32 am,,Estimated distribution - December 2026  2  pages  175.1KB
+ODY,31/12/2026  9:37 am,,NMG: NMG notes ODY announcement of competing proposal  1  page  489.1KB
 GHI,31/12/2026  9:32 am,,Estimated distribution - December 2026  2  pages  175.1KB
 GSC,31/12/2026  9:32 am,,Estimated distribution - December 2026  2  pages  175.1KB
+ASU,31/12/2026  9:32 am,,Estimated distribution - December 2026  2  pages  175.1KB
 PGL,31/12/2026  9:28 am,Â,Letter to Shareholders  1  page  111.8KB
 PGL,31/12/2026  9:27 am,Â,Notice of General Meeting/Proxy Form  21  pages  908.6KB
 CAM,31/12/2026  9:27 am,Â,Update - Notification of buy-back - CAMG  6  pages  14.9KB
@@ -163,8 +171,8 @@ CTW,31/12/2026  9:14 am,Â,CitiFirst MINIs Cash Amounts for Stop Loss Event 30 D
 BRN,31/12/2026  9:14 am,Â,Final Director's Interest Notice  2  pages  277.8KB
 ILT,31/12/2026  9:13 am,Â,Orient Metallurgical Test Work Update - Amended  15  pages  1.6MB
 HAS,31/12/2026  9:12 am,,Response to ASX Price Query  3  pages  324.0KB
-FAU,31/12/2026  9:11 am,Â,Change in substantial holding for JAV  4  pages  235.7KB
 JAV,31/12/2026  9:11 am,Â,Change in substantial holding from FAU  4  pages  235.7KB
+FAU,31/12/2026  9:11 am,Â,Change in substantial holding for JAV  4  pages  235.7KB
 ALA,31/12/2026  9:09 am,Â,Change of Director's Interest Notice - DW  3  pages  258.8KB
 DCC,31/12/2026  9:08 am,Â,Update - Notification of buy-back - DCC  6  pages  14.5KB
 QUE,31/12/2026  9:07 am,Â,Removal from Official List  1  page  84.5KB
